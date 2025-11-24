@@ -2,16 +2,6 @@
 
 Uma aplicação gráfica desenvolvida em Python para gerenciar usuários do sistema Linux (Lubuntu/Ubuntu), permitindo operações básicas de criação, modificação e exclusão de usuários através de uma interface amigável.
 
-## Características
-
-- ✅ **Listagem de Usuários**: Visualize todos os usuários do sistema com informações detalhadas
-- ✅ **Criação de Usuários**: Crie novos usuários com configurações personalizadas
-- ✅ **Modificação de Usuários**: Altere grupo principal, diretório home e shell
-- ✅ **Exclusão de Usuários**: Remova usuários com opção de excluir diretório home
-- ✅ **Alteração de Senhas**: Defina ou altere senhas de usuários
-- ✅ **Gerenciamento de Grupos**: Adicione usuários a grupos adicionais
-- ✅ **Verificação de Privilégios**: Verifica automaticamente se está rodando com privilégios root
-
 ## Requisitos
 
 - Python 3.6 ou superior
@@ -27,27 +17,10 @@ sudo apt-get update
 sudo apt-get install python3-tk
 ```
 
-**Fedora:**
-```bash
-sudo dnf install python3-tkinter
-```
-
 **Arch Linux:**
 ```bash
 sudo pacman -S tk
 ```
-
-## Instalação
-
-1. Clone ou baixe este repositório
-2. Certifique-se de que o Python 3 está instalado:
-   ```bash
-   python3 --version
-   ```
-
-## Uso
-
-### Executar a aplicação
 
 **IMPORTANTE**: Esta aplicação requer privilégios de root para funcionar corretamente.
 
